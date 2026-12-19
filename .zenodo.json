@@ -1,0 +1,14 @@
+{
+  "title": "LunarlinkCode: analysis and simulation code for fixed point-to-point radio links on the lunar surface",
+  "description": "Code that produces every figure, table and number of the paper \"Energy Cost–Benefit Analysis of Radio Architectures for Fixed Point-to-Point Links on the Lunar Surface\" (F. R. P. Cavalcanti, submitted to the IEEE Open Journal of the Communications Society): lunar two-ray and LoS-MIMO channel models (ITU-R P.2170), transceiver energy model, decision maps, symbol-level phase-noise simulation and south-pole terrain analysis on LOLA elevation data.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Cavalcanti, Francisco Rodrigo Porto",
+      "affiliation": "Wireless Telecommunications Research Group (GTEL), Federal University of Ceará"
+    }
+  ],
+  "keywords": ["lunar communications", "line-of-sight MIMO", "energy efficiency", "microwave backhaul", "radio propagation"],
+  "notes": "This work was supported by the Brazilian National Research and Educational Network (RNP) of the Ministry of Science, Technology and Innovation (MCTI) of Brazil, through the Brasil 6G project."
+}
