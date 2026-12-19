@@ -1,0 +1,259 @@
+{
+ "SISO_last_rate_vs_pn_floor_gbps": {
+  "34": 1.87,
+  "35": 1.91,
+  "36": 1.96,
+  "37": 2.0,
+  "38": 2.03,
+  "40": 2.03
+ },
+ "SISO_2G_required_vs_floor_dB": {
+  "required": 35.01,
+  "floor": 37.48
+ },
+ "MIMO2_winning_points_vs_xpd": {
+  "35": 22,
+  "35.5": 18,
+  "36": 15,
+  "36.5": 12,
+  "37": 9,
+  "37.5": 6,
+  "38": 3,
+  "38.5": 1,
+  "39": 0,
+  "39.5": 0,
+  "40": 0
+ },
+ "transitions_vs_extra_loss_dB": {
+  "0": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    2.05,
+    "DP"
+   ],
+   [
+    3.3,
+    "MIMO2"
+   ],
+   [
+    3.95,
+    "DPMIMO2"
+   ],
+   [
+    6.45,
+    "MIMO4"
+   ],
+   [
+    7.95,
+    null
+   ]
+  ],
+  "3": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    2.05,
+    "DP"
+   ],
+   [
+    3.3,
+    "MIMO2"
+   ],
+   [
+    3.95,
+    "DPMIMO2"
+   ],
+   [
+    6.45,
+    "MIMO4"
+   ],
+   [
+    7.9,
+    null
+   ]
+  ],
+  "6": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    2.05,
+    "DP"
+   ],
+   [
+    3.25,
+    "MIMO2"
+   ],
+   [
+    3.9,
+    "DPMIMO2"
+   ],
+   [
+    6.45,
+    "MIMO4"
+   ],
+   [
+    7.85,
+    null
+   ]
+  ],
+  "10": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    1.9,
+    "DP"
+   ],
+   [
+    3.2,
+    "MIMO2"
+   ],
+   [
+    3.8,
+    "DPMIMO2"
+   ],
+   [
+    6.35,
+    "MIMO4"
+   ],
+   [
+    7.7,
+    null
+   ]
+  ],
+  "15": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    1.75,
+    "DP"
+   ],
+   [
+    3.05,
+    "MIMO2"
+   ],
+   [
+    3.55,
+    "DPMIMO2"
+   ],
+   [
+    6.2,
+    "MIMO4"
+   ],
+   [
+    7.4,
+    null
+   ]
+  ],
+  "20": [
+   [
+    0.05,
+    "SISO"
+   ],
+   [
+    1.5,
+    "DP"
+   ],
+   [
+    2.8,
+    "MIMO2"
+   ],
+   [
+    3.2,
+    "DPMIMO2"
+   ],
+   [
+    5.85,
+    "MIMO4"
+   ],
+   [
+    6.85,
+    null
+   ]
+  ]
+ },
+ "example_3G_12km": {
+  "250MHz": {
+   "arch": "DP",
+   "P_term": 21.37,
+   "boom_m": 0.0
+  },
+  "500MHz": {
+   "arch": "SISO",
+   "P_term": 18.55,
+   "boom_m": 0.0
+  },
+  "125MHz": {
+   "arch": "DPMIMO2",
+   "P_term": 32.07,
+   "boom_m": 8.03
+  },
+  "saving_500_vs_250_pct": 13.2
+ },
+ "masses_kg": {
+  "SISO_0.05G": {
+   "antenna": 1.1,
+   "structure": 0.0,
+   "electronics": 5.7,
+   "power": 6.2,
+   "total": 13.0
+  },
+  "DP_2.05G": {
+   "antenna": 1.4,
+   "structure": 0.0,
+   "electronics": 6.9,
+   "power": 8.4,
+   "total": 16.7
+  },
+  "MIMO2_3.3G": {
+   "antenna": 2.2,
+   "structure": 11.0,
+   "electronics": 8.9,
+   "power": 10.7,
+   "total": 32.7
+  },
+  "DPMIMO2_3.95G": {
+   "antenna": 2.8,
+   "structure": 11.0,
+   "electronics": 11.3,
+   "power": 15.2,
+   "total": 40.3
+  },
+  "MIMO4_6.45G": {
+   "antenna": 4.3,
+   "structure": 23.3,
+   "electronics": 15.3,
+   "power": 19.6,
+   "total": 62.6
+  }
+ },
+ "reflector_mass_by_dish_m": {
+  "0.59": {
+   "reflector": 1.09,
+   "SISO_terminal_40km": 13.3
+  },
+  "0.9": {
+   "reflector": 2.54,
+   "SISO_terminal_40km": 14.5
+  },
+  "1.2": {
+   "reflector": 4.52,
+   "SISO_terminal_40km": 16.5
+  },
+  "2.4": {
+   "reflector": 18.1,
+   "SISO_terminal_40km": 30.1
+  }
+ },
+ "mimo4_orthogonal_20m_span_up_to_km": 16.5
+}

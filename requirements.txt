@@ -1,0 +1,5 @@
+# Versions used to produce the results of paper v1.12 (Python 3.13)
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0   # only for prepare_dem.py (needs OpenJPEG support)

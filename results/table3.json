@@ -1,0 +1,246 @@
+{
+ "boundaries_gbps": {
+  "SISO": 2.0,
+  "DP": 3.25,
+  "MIMO2": 3.9,
+  "DPMIMO2": 6.4,
+  "MIMO4": 7.9
+ },
+ "max_feasible_gbps": {
+  "SISO": 2.037,
+  "DP": 3.282,
+  "MIMO2": 3.945,
+  "DPMIMO2": 6.449,
+  "MIMO4": 7.926
+ },
+ "ebit_at_limit_nJ": {
+  "SISO": 16.2,
+  "DP": 15.4,
+  "MIMO2": 15.5,
+  "DPMIMO2": 14.2,
+  "MIMO4": 14.1
+ },
+ "ebit_at_grid_limit_nJ": {
+  "SISO": 16.3,
+  "DP": 13.9,
+  "MIMO2": 14.5,
+  "DPMIMO2": 12.5,
+  "MIMO4": 13.5
+ },
+ "jumps": {
+  "SISO->DP": {
+   "rate_gbps": 2.037,
+   "P_a": 16.51,
+   "P_b": 21.05,
+   "pct": 27.5
+  },
+  "DP->MIMO2": {
+   "rate_gbps": 3.282,
+   "P_a": 25.26,
+   "P_b": 26.64,
+   "pct": 5.5
+  },
+  "MIMO2->DPMIMO2": {
+   "rate_gbps": 3.945,
+   "P_a": 30.48,
+   "P_b": 37.88,
+   "pct": 24.3
+  },
+  "DPMIMO2->MIMO4": {
+   "rate_gbps": 6.449,
+   "P_a": 45.82,
+   "P_b": 49.0,
+   "pct": 6.9
+  }
+ },
+ "jumps_grid": {
+  "SISO->DP": {
+   "rate_gbps": 2.0,
+   "P_a": 16.27,
+   "P_b": 21.04,
+   "pct": 29.3
+  },
+  "DP->MIMO2": {
+   "rate_gbps": 3.25,
+   "P_a": 22.58,
+   "P_b": 26.63,
+   "pct": 18.0
+  },
+  "MIMO2->DPMIMO2": {
+   "rate_gbps": 3.9,
+   "P_a": 28.24,
+   "P_b": 37.87,
+   "pct": 34.1
+  },
+  "DPMIMO2->MIMO4": {
+   "rate_gbps": 6.4,
+   "P_a": 40.12,
+   "P_b": 48.99,
+   "pct": 22.1
+  }
+ },
+ "table3_rows": {
+  "SISO": {
+   "rate_gbps": [
+    0.05,
+    2.0
+   ],
+   "spectral_eff": [
+    0.2,
+    8.0
+   ],
+   "P_term_W": [
+    15.5,
+    17.9
+   ],
+   "mass_kg": [
+    13.0,
+    13.3
+   ]
+  },
+  "DP": {
+   "rate_gbps": [
+    2.05,
+    3.25
+   ],
+   "spectral_eff": [
+    8.2,
+    13.0
+   ],
+   "P_term_W": [
+    21.0,
+    25.7
+   ],
+   "mass_kg": [
+    16.7,
+    17.3
+   ]
+  },
+  "MIMO2": {
+   "rate_gbps": [
+    3.3,
+    3.9
+   ],
+   "spectral_eff": [
+    13.2,
+    15.6
+   ],
+   "P_term_W": [
+    26.6,
+    30.9
+   ],
+   "mass_kg": [
+    32.7,
+    33.4
+   ]
+  },
+  "DPMIMO2": {
+   "rate_gbps": [
+    3.95,
+    6.4
+   ],
+   "spectral_eff": [
+    15.8,
+    25.6
+   ],
+   "P_term_W": [
+    37.9,
+    46.0
+   ],
+   "mass_kg": [
+    40.3,
+    41.2
+   ]
+  },
+  "MIMO4": {
+   "rate_gbps": [
+    6.45,
+    7.9
+   ],
+   "spectral_eff": [
+    25.8,
+    31.6
+   ],
+   "P_term_W": [
+    49.0,
+    57.1
+   ],
+   "mass_kg": [
+    62.6,
+    64.3
+   ]
+  }
+ },
+ "xpd35_limits": {
+  "SISO": 2.0,
+  "DP": 3.7,
+  "MIMO2": 3.9,
+  "DPMIMO2": 7.2,
+  "MIMO4": 7.9
+ },
+ "xpd40_limits": {
+  "SISO": 2.0,
+  "DP": 4.0,
+  "MIMO2": null,
+  "DPMIMO2": 7.6,
+  "MIMO4": 7.9
+ },
+ "DP_max_xpd35_gbps": 3.725,
+ "DP_max_xpd40_gbps": 4.005,
+ "limits_40km_by_dish_m": {
+  "0.59": {
+   "SISO": 1.8,
+   "DP": 3.1,
+   "MIMO2": 3.65,
+   "DPMIMO2": 6.25,
+   "MIMO4": null
+  },
+  "0.9": {
+   "SISO": 2.0,
+   "DP": 3.25,
+   "MIMO2": 3.85,
+   "DPMIMO2": 6.4,
+   "MIMO4": null
+  },
+  "1.2": {
+   "SISO": 2.0,
+   "DP": 3.25,
+   "MIMO2": 3.9,
+   "DPMIMO2": 6.45,
+   "MIMO4": 6.8
+  },
+  "2.4": {
+   "SISO": 2.0,
+   "DP": 3.3,
+   "MIMO2": 3.95,
+   "DPMIMO2": 6.45,
+   "MIMO4": 7.75
+  }
+ },
+ "max_feasible_40km_gbps": {
+  "SISO": 1.825,
+  "DP": 3.131,
+  "MIMO2": 3.676,
+  "DPMIMO2": 6.282,
+  "MIMO4": 4.815
+ },
+ "pn30_limits": {
+  "SISO": 1.65,
+  "DP": 2.95,
+  "MIMO2": 3.05,
+  "DPMIMO2": 5.65,
+  "MIMO4": 6.15
+ },
+ "margin_SISO_2G_dB": 6.1,
+ "margin_DP_2G_dB": 30.4,
+ "mimo4_orthogonal_span_le_20m_up_to_km": 16.5,
+ "mimo4_max_distance_km": {
+  "6.45G": 30.5,
+  "7G": 27.5,
+  "7.9G": 13.0
+ },
+ "ratio_4x4_to_SISO_2G_full_night": {
+  "duty1": 2.97,
+  "duty0.1": 3.68
+ }
+}

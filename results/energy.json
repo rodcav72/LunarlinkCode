@@ -1,0 +1,76 @@
+{
+ "breakdown_10km": {
+  "SISO_1G": {
+   "PA (DC)": 0.30277008416507506,
+   "RF chains + converters": 3.1,
+   "LO synthesizers": 4.3,
+   "Baseband": 4.781481481481481,
+   "DC-DC loss": 3.121062891411638,
+   "Thermal make-up": 0.0,
+   "P_term": 15.605314457058194
+  },
+  "SISO_2G": {
+   "PA (DC)": 0.7375064357363513,
+   "RF chains + converters": 3.1,
+   "LO synthesizers": 4.3,
+   "Baseband": 4.881481481481481,
+   "DC-DC loss": 3.2547469793044588,
+   "Thermal make-up": 0.0,
+   "P_term": 16.273734896522292
+  },
+  "DP_2G": {
+   "PA (DC)": 0.6060401246307121,
+   "RF chains + converters": 6.2,
+   "LO synthesizers": 4.3,
+   "Baseband": 5.725925925925926,
+   "DC-DC loss": 4.207991512639158,
+   "Thermal make-up": 0.0,
+   "P_term": 21.039957563195795
+  },
+  "MIMO2_2G": {
+   "PA (DC)": 0.6028069067378351,
+   "RF chains + converters": 6.2,
+   "LO synthesizers": 8.6,
+   "Baseband": 5.725925925925926,
+   "DC-DC loss": 5.2821832081659394,
+   "Thermal make-up": 0.0,
+   "P_term": 26.4109160408297
+  },
+  "DP_3G": {
+   "PA (DC)": 0.7191516347573855,
+   "RF chains + converters": 6.2,
+   "LO synthesizers": 4.3,
+   "Baseband": 5.825925925925926,
+   "DC-DC loss": 4.261269390170828,
+   "Thermal make-up": 0.0,
+   "P_term": 21.306346950854138
+  },
+  "MIMO2_3G": {
+   "PA (DC)": 0.6281421921001364,
+   "RF chains + converters": 6.2,
+   "LO synthesizers": 8.6,
+   "Baseband": 5.825925925925926,
+   "DC-DC loss": 5.313517029506514,
+   "Thermal make-up": 0.0,
+   "P_term": 26.567585147532576
+  },
+  "DPMIMO2_4G": {
+   "PA (DC)": 1.206127766430718,
+   "RF chains + converters": 12.399999999999999,
+   "LO synthesizers": 8.6,
+   "Baseband": 8.103703703703705,
+   "DC-DC loss": 7.577457867533607,
+   "Thermal make-up": 0.0,
+   "P_term": 37.88728933766803
+  },
+  "MIMO4_4G": {
+   "PA (DC)": 1.2028069067378435,
+   "RF chains + converters": 12.4,
+   "LO synthesizers": 17.2,
+   "Baseband": 8.103703703703705,
+   "DC-DC loss": 9.726627652610382,
+   "Thermal make-up": 0.0,
+   "P_term": 48.633138263051926
+  }
+ }
+}
