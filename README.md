@@ -6,10 +6,8 @@ Analysis and simulation code for the paper
 > Fixed Point-to-Point Links on the Lunar Surface," submitted to the IEEE Open
 > Journal of the Communications Society.
 
-**Version: paper-v1.12 (2026-12-09).** The top level of this repository holds only the code
-that produces the results of this version of the paper. Earlier code states are kept,
-clearly labelled, under [`archive/`](archive/README.md); they are **not** needed to
-reproduce the paper and should not be used for it.
+**Version: paper-v1.12 (2026-12-09).** This repository holds only the code that produces
+the results of this version of the paper.
 
 ## Layout
 
@@ -22,7 +20,6 @@ reproduce the paper and should not be used for it.
 | `results/` | Numerical results written by the scripts (JSON) |
 | `output/figures`, `output/tables` | Figures (PDF) and tables (LaTeX) exactly as included in the paper |
 | `data/` | Place for the LOLA elevation model (not distributed; see `data/README.md`) |
-| `archive/` | Superseded code states, for the record only |
 
 ## Where each result of the paper comes from
 
